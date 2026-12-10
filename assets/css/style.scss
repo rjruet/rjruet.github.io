@@ -8,6 +8,10 @@ $body-link-color: #1e6091;
 
 @import "{{ site.theme }}";
 
+html {
+  scroll-behavior: smooth;
+}
+
 .page-header {
   padding: 3.5rem 2rem 3rem;
 }
@@ -184,5 +188,72 @@ $body-link-color: #1e6091;
 
   .page-header {
     padding: 2.5rem 1rem 2.5rem;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0f1720;
+    color: #c3cfdb;
+  }
+
+  a {
+    color: #7fb6e8;
+  }
+
+  .main-content h1,
+  .main-content h2,
+  .main-content h3,
+  .main-content h4,
+  .main-content h5,
+  .main-content h6,
+  .hero-title,
+  .project-card h3 {
+    color: #8ab8e6;
+  }
+
+  .hero-sub,
+  .project-card p,
+  .site-foot {
+    color: #93a5b6;
+  }
+
+  .project-meta {
+    color: #7f93a6;
+  }
+
+  .project-card {
+    background: #16212c;
+    border-color: #27374a;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+
+  .project-card:hover {
+    border-color: #3c5d82;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .chip {
+    background: #1a2938;
+    border-color: #2b4258;
+    color: #a9c8e8;
+  }
+
+  .btn-outline {
+    color: #8ab8e6 !important;
+    border-color: #8ab8e6;
+  }
+
+  .btn-outline:hover {
+    background: #16212c;
+  }
+
+  .avatar {
+    border-color: #16212c;
+  }
+
+  hr {
+    border-bottom-color: #27374a;
   }
 }
