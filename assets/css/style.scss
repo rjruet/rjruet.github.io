@@ -55,6 +55,99 @@ html {
   margin-top: 1.25rem;
 }
 
+/* Flagship application */
+.flagship {
+  margin: 0.5rem 0 2.5rem;
+  padding: 1.75rem 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0d3b66, #1e6091);
+  color: #eaf2fb;
+  box-shadow: 0 14px 34px rgba(13, 59, 102, 0.28);
+}
+
+.flagship-badge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #dcebfa;
+}
+
+.flagship h2 {
+  margin: 0.55rem 0 0.15rem;
+  color: #fff;
+  font-size: 1.9rem;
+}
+
+.flagship-sub {
+  margin: 0;
+  color: #b9d3ea;
+  font-size: 0.95rem;
+}
+
+.flagship p {
+  color: #dcebfa;
+}
+
+.flagship-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.4rem 1.5rem;
+  margin: 1rem 0 0.5rem;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+}
+
+.flagship-features li {
+  margin-bottom: 0.35rem;
+}
+
+.flagship-features strong {
+  color: #fff;
+}
+
+.flagship-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 1.1rem 0 0.4rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.flagship-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.flagship-stats strong {
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.flagship-stats span {
+  font-size: 0.78rem;
+  color: #b9d3ea;
+}
+
+.flagship .btn-light {
+  background: #fff;
+  color: #0d3b66 !important;
+}
+
+.flagship .btn-ghost {
+  background: transparent;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.flagship .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
 /* Buttons */
 .btn {
   display: inline-block;
@@ -189,6 +282,14 @@ html {
   .page-header {
     padding: 2.5rem 1rem 2.5rem;
   }
+
+  .flagship {
+    padding: 1.4rem 1.1rem;
+  }
+
+  .flagship-stats {
+    gap: 1.2rem;
+  }
 }
 
 /* Dark mode */
@@ -251,6 +352,18 @@ html {
 
   .avatar {
     border-color: #16212c;
+  }
+
+  .flagship h2,
+  .flagship-features strong,
+  .flagship-stats strong {
+    color: #fff;
+  }
+
+  .flagship p,
+  .flagship-features,
+  .flagship-features li {
+    color: #dcebfa;
   }
 
   hr {

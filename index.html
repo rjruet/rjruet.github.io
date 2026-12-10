@@ -9,10 +9,10 @@ image: https://github.com/rjruet.png
     <h2 class="hero-title">Hi, I'm Rabiul 👋</h2>
     <p class="hero-sub">Software Engineer at <strong>Islami Bank Bangladesh PLC</strong></p>
     <p>
-      I work where reliable backend systems meet everyday mobile apps: Spring services
-      on the server, and Flutter apps that keep working when the network doesn't.
-      Recent projects include <strong>Lekhok</strong>, an on-device predictive writing
-      tool for Bengali and English.
+      My main project is <strong>BirdsEye</strong>, a national-scale election data
+      and GIS platform built on Java 21, Spring WebFlux and PostgreSQL. I also build
+      offline-first mobile tools like <strong>Lekhok</strong>, an on-device predictive
+      writing tool for Bengali and English.
     </p>
     <p class="hero-links">
       <a class="btn" href="https://github.com/rjruet">GitHub profile</a>
@@ -21,12 +21,41 @@ image: https://github.com/rjruet.png
   </div>
 </section>
 
+<section class="flagship" id="birdseye">
+  <span class="flagship-badge">Flagship application</span>
+  <h2>BirdsEye</h2>
+  <p class="flagship-sub">Election data &amp; GIS platform · Java 21 · Spring WebFlux · PostgreSQL</p>
+  <p>
+    BirdsEye is a national-scale election management platform: voter and candidate
+    records, constituency and vote-center mapping, OCR-assisted data imports, and a
+    reactive API behind a secure admin console — backed by a companion geography
+    lookup service.
+  </p>
+  <ul class="flagship-features">
+    <li><strong>Voter roll pipeline</strong> — upload, verify and rectify scanned voter data with OCR checks.</li>
+    <li><strong>Constituencies &amp; GIS</strong> — area hierarchy, vote centers and map views.</li>
+    <li><strong>Candidates &amp; results</strong> — parties, polling agents and result tracking.</li>
+    <li><strong>Security</strong> — JWT plus Google OAuth2, role-based access and rate limiting.</li>
+    <li><strong>Reactive core</strong> — WebFlux, R2DBC PostgreSQL, Flyway migrations and caching.</li>
+    <li><strong>Lookup API</strong> — divisions, districts, upazilas, unions, wards, villages and parties.</li>
+  </ul>
+  <div class="flagship-stats">
+    <div><strong>405</strong><span>Java source files</span></div>
+    <div><strong>53</strong><span>controllers</span></div>
+    <div><strong>Java 21</strong><span>Spring Boot 3.2</span></div>
+  </div>
+  <p class="flagship-links">
+    <a class="btn btn-light" href="https://github.com/rjruet/birdseye">BirdsEye source</a>
+    <a class="btn btn-ghost" href="https://github.com/rjruet/birdseyelookup">Lookup service</a>
+  </p>
+</section>
+
 <h2 id="about">About</h2>
 <p>
-  I'm a software engineer based in Bangladesh. My day-to-day stack is Java and
-  Spring, and my side projects tend to be offline-first tools written in Rust,
-  Dart and Go. I care about software that is fast, private by default, and works
-  on the devices people actually carry.
+  I'm a software engineer based in Bangladesh. Most of my backend work goes into
+  <strong>BirdsEye</strong>; outside that I build offline-first tools in Rust, Dart
+  and Go. I care about software that is fast, private by default, and works on the
+  devices people actually carry.
 </p>
 
 <h2 id="skills">Skills &amp; tools</h2>
@@ -101,6 +130,8 @@ image: https://github.com/rjruet.png
 
 <h2 id="links">Links</h2>
 <ul class="links">
+  <li><a href="https://github.com/rjruet/birdseye">BirdsEye</a> — flagship election data &amp; GIS platform</li>
+  <li><a href="https://github.com/rjruet/birdseyelookup">BirdsEye Lookup</a> — geography lookup service</li>
   <li><a href="https://github.com/rjruet">github.com/rjruet</a> — code and repositories</li>
   <li><a href="https://github.com/rjruet/compilot-release">Lekhok releases</a> — Windows installer and Android APK</li>
   <li><a href="https://github.com/rjruet/bji-releases">BJI Daily Report releases</a> — public APK builds</li>
