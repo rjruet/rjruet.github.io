@@ -1,148 +1,418 @@
 ---
-layout: default
-image: https://github.com/rjruet.png
 ---
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Rabiul Alam — Software Engineer · BirdsEye &amp; offline-first tools</title>
+<meta name="description" content="Md. Rabiul Alam — Software Engineer at Islami Bank Bangladesh PLC. Creator of BirdsEye, an election data and GIS platform, and offline-first tools like Lekhok.">
+<meta name="author" content="Md. Rabiul Alam">
+<link rel="canonical" href="https://rjruet.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Md. Rabiul Alam — Software Engineer">
+<meta property="og:description" content="Creator of BirdsEye (election data &amp; GIS) and offline-first tools like Lekhok.">
+<meta property="og:url" content="https://rjruet.github.io/">
+<meta property="og:image" content="https://rjruet.github.io/assets/img/photo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Md. Rabiul Alam — Software Engineer">
+<meta name="twitter:description" content="Creator of BirdsEye (election data &amp; GIS) and offline-first tools like Lekhok.">
+<meta name="twitter:image" content="https://rjruet.github.io/assets/img/photo.jpg">
+<meta name="theme-color" content="#14365f">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Md. Rabiul Alam",
+  "url": "https://rjruet.github.io/",
+  "image": "https://rjruet.github.io/assets/img/photo.jpg",
+  "jobTitle": "Software Engineer",
+  "worksFor": { "@type": "Organization", "name": "Islami Bank Bangladesh PLC" },
+  "sameAs": [
+    "https://github.com/rjruet",
+    "https://www.linkedin.com/in/md-rabiul-alam-6382a833/",
+    "https://www.youtube.com/@MindCoderBd",
+    "https://www.facebook.com/mralam1988"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
 
-<section class="hero">
-  <img class="avatar" src="https://github.com/rjruet.png" alt="Md. Rabiul Alam" width="144" height="144">
-  <div class="hero-copy">
-    <h2 class="hero-title">Hi, I'm Rabiul 👋</h2>
-    <p class="hero-sub">Software Engineer at <strong>Islami Bank Bangladesh PLC</strong></p>
-    <p>
-      My main project is <strong>BirdsEye</strong>, a national-scale election data
-      and GIS platform built on Java 21, Spring WebFlux and PostgreSQL. I also build
-      offline-first mobile tools like <strong>Lekhok</strong>, an on-device predictive
-      writing tool for Bengali and English.
-    </p>
-    <p class="hero-links">
-      <a class="btn" href="https://github.com/rjruet">GitHub</a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/">LinkedIn</a>
-      <a class="btn btn-outline" href="https://www.youtube.com/@MindCoderBd">YouTube</a>
-      <a class="btn btn-outline" href="https://www.facebook.com/mralam1988">Facebook</a>
-    </p>
+<!-- Mobile top bar -->
+<header class="mobile-bar">
+  <div class="mobile-id">
+    <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Md. Rabiul Alam">
+    <div><strong>Md. Rabiul Alam</strong><span>Software Engineer</span></div>
   </div>
-</section>
+  <button class="icon-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</header>
 
-<section class="flagship" id="birdseye">
-  <span class="flagship-badge">Flagship application</span>
-  <h2>BirdsEye</h2>
-  <p class="flagship-sub">Election data &amp; GIS platform · Java 21 · Spring WebFlux · PostgreSQL</p>
-  <p>
-    BirdsEye is a national-scale election management platform: voter and candidate
-    records, constituency and vote-center mapping, OCR-assisted data imports, and a
-    reactive API behind a secure admin console — backed by a companion geography
-    lookup service.
-  </p>
-  <ul class="flagship-features">
-    <li><strong>Voter roll pipeline</strong> — upload, verify and rectify scanned voter data with OCR checks.</li>
-    <li><strong>Constituencies &amp; GIS</strong> — area hierarchy, vote centers and map views.</li>
-    <li><strong>Candidates &amp; results</strong> — parties, polling agents and result tracking.</li>
-    <li><strong>Security</strong> — JWT plus Google OAuth2, role-based access and rate limiting.</li>
-    <li><strong>Reactive core</strong> — WebFlux, R2DBC PostgreSQL, Flyway migrations and caching.</li>
-    <li><strong>Lookup API</strong> — divisions, districts, upazilas, unions, wards, villages and parties.</li>
-  </ul>
-  <div class="flagship-stats">
-    <div><strong>405</strong><span>Java source files</span></div>
-    <div><strong>53</strong><span>controllers</span></div>
-    <div><strong>Java 21</strong><span>Spring Boot 3.2</span></div>
-  </div>
-  <p class="flagship-links">
-    <a class="btn btn-light" href="https://github.com/rjruet/birdseye">BirdsEye source</a>
-    <a class="btn btn-ghost" href="https://github.com/rjruet/birdseyelookup">Lookup service</a>
-  </p>
-</section>
+<div class="shell">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar" aria-label="Profile sidebar">
+    <button class="side-close" id="closeBtn" aria-label="Close navigation">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
 
-<h2 id="about">About</h2>
-<p>
-  I'm a software engineer based in Bangladesh. Most of my backend work goes into
-  <strong>BirdsEye</strong>; outside that I build offline-first tools in Rust, Dart
-  and Go. I care about software that is fast, private by default, and works on the
-  devices people actually carry.
-</p>
+    <div class="profile">
+      <div class="avatar-ring"><img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Md. Rabiul Alam"></div>
+      <p class="side-name">Md. Rabiul Alam</p>
+      <p class="side-role">Software Engineer</p>
+      <p class="side-org">Islami Bank Bangladesh PLC</p>
+      <span class="loc-pill"><span class="pulse"></span> Based in Bangladesh</span>
+    </div>
 
-<h2 id="skills">Skills &amp; tools</h2>
-<p class="chips">
-  <span class="chip">Java</span>
-  <span class="chip">Spring Boot</span>
-  <span class="chip">Spring WebFlux</span>
-  <span class="chip">Spring Security</span>
-  <span class="chip">Apache Kafka</span>
-  <span class="chip">Rust</span>
-  <span class="chip">Dart</span>
-  <span class="chip">Flutter</span>
-  <span class="chip">Go</span>
-  <span class="chip">Python</span>
-  <span class="chip">FastAPI</span>
-  <span class="chip">TypeScript</span>
-  <span class="chip">Angular</span>
-  <span class="chip">PostgreSQL</span>
-  <span class="chip">Docker</span>
-</p>
+    <nav class="nav" aria-label="Primary navigation">
+      <span class="nav-label">Explore</span>
+      <a class="nav-link active" href="#home" data-nav="home">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Home
+      </a>
+      <a class="nav-link" href="#about" data-nav="about">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></svg>
+        About
+      </a>
+      <a class="nav-link" href="#skills" data-nav="skills">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        Skills &amp; tools
+      </a>
+      <a class="nav-link" href="#flagship" data-nav="flagship">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+        BirdsEye <span class="nav-count">Flagship</span>
+      </a>
+      <a class="nav-link" href="#repositories" data-nav="repositories">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+        Repositories <span class="nav-count">8</span>
+      </a>
+      <a class="nav-link" href="#links" data-nav="links">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        Links &amp; contact
+      </a>
+    </nav>
 
-<h2 id="projects">Projects</h2>
-<p>Things I have built and published, most of them still in daily use.</p>
+    <div class="side-foot">
+      <button class="cmd-btn" id="openPalette" type="button">
+        <span style="display:inline-flex;align-items:center;gap:8px">
+          <svg class="ico" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          Search / jump
+        </span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <div class="side-actions">
+        <div class="socials">
+          <a class="icon-btn" href="https://github.com/rjruet" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.facebook.com/mralam1988" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
+          <svg class="ico moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="ico sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
 
-<div class="project-grid">
-  <a class="project-card" href="https://github.com/rjruet/compilot">
-    <span class="lang lang-rust" title="Rust"></span>
-    <h3>Lekhok</h3>
-    <p>On-device bilingual Bengali + English predictive writing tool. Predicts words and phrases as you type, fixes typos, and learns on your own machine — offline, no account, no telemetry.</p>
-    <span class="project-meta">Rust · Tauri · Android IME</span>
-  </a>
+  <!-- Content -->
+  <main class="content">
 
-  <a class="project-card" href="https://github.com/rjruet/bjidailyreport">
-    <span class="lang lang-dart" title="Dart"></span>
-    <h3>BJI Daily Report</h3>
-    <p>Fully offline Flutter app that digitises three Bangladesh Jamaat-e-Islami paper forms. Bengali UI throughout, local SQLite storage, optional PIN lock.</p>
-    <span class="project-meta">Flutter · Dart · SQLite</span>
-  </a>
+    <!-- HOME -->
+    <section id="home" class="section hero" aria-label="Introduction">
+      <div class="hero-copy">
+        <p class="eyebrow">Software Engineer &middot; Builder</p>
+        <h1 class="hero-title">Hi, I'm <span class="grad">Rabiul</span>.</h1>
+        <p class="hero-role">Software Engineer at <strong>Islami Bank Bangladesh PLC</strong></p>
+        <p class="hero-sub">I build national-scale election &amp; GIS platforms in Java, and offline-first tools in Rust, Dart and Go — software that is fast, private by default, and made for the devices people actually carry.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#repositories">
+            Explore repositories
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a class="btn btn-glass" href="#links">Get in touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>405</strong><span>Java source files in BirdsEye</span></div>
+          <div class="stat"><strong>53</strong><span>Controllers</span></div>
+          <div class="stat"><strong>8</strong><span>Public repositories</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait">
+          <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Portrait of Md. Rabiul Alam">
+          <span class="portrait-tag"><span class="dot"></span> BirdsEye · Flagship</span>
+          <div class="portrait-chip"><strong>Java 21</strong><span>Spring WebFlux</span></div>
+        </div>
+      </div>
+    </section>
 
-  <a class="project-card" href="https://github.com/rjruet/iebelection">
-    <span class="lang lang-dart" title="Dart"></span>
-    <h3>IEB Election Guide</h3>
-    <p>Independent mobile guide for the IEB Election 2027–2028 term: voter status checks, candidate search and a 154-design photocard library.</p>
-    <span class="project-meta">Flutter · Dart · REST API</span>
-  </a>
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="sec-head">
+        <span class="mono-tag">01 · About</span>
+        <h2 id="about-title">Engineer behind <span class="grad">BirdsEye</span> and offline-first tools</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card glass card-sheen">
+          <p>I'm a software engineer based in Bangladesh. Most of my backend work goes into <strong>BirdsEye</strong>, a national-scale election data and GIS platform built on <strong>Java 21, Spring WebFlux and PostgreSQL</strong>.</p>
+          <p>Outside that, I build offline-first tools in <strong>Rust, Dart and Go</strong> — like <strong>Lekhok</strong>, an on-device predictive writing tool for Bengali and English that needs no account and sends no telemetry.</p>
+          <p>I care about software that is fast, private by default, and works on the devices people actually carry.</p>
+          <div class="value-chips">
+            <span class="value-chip">fast</span>
+            <span class="value-chip">private by default</span>
+            <span class="value-chip">offline-first</span>
+            <span class="value-chip">reactive backend</span>
+            <span class="value-chip">national scale</span>
+          </div>
+        </article>
+        <div class="info-stack">
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+            <div><small>Role</small><strong>Software Engineer</strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/></svg></span>
+            <div><small>Organisation</small><strong>Islami Bank Bangladesh PLC</strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><small>Location</small><strong>Bangladesh</strong></div>
+          </div>
+          <div class="info-tile">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+            <div><small>Focus</small><strong>Reactive Java · GIS · offline mobile</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <a class="project-card" href="https://github.com/rjruet/NationElectionApp">
-    <span class="lang lang-go" title="Go"></span>
-    <h3>NationElectionApp</h3>
-    <p>Election platform built with the Grit framework: Go API, Next.js frontend, and PostgreSQL, Redis and MinIO behind it.</p>
-    <span class="project-meta">Go · Next.js · PostgreSQL</span>
-  </a>
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="sec-head">
+        <span class="mono-tag">02 · Skills &amp; tools</span>
+        <h2 id="skills-title">A toolbox for <span class="grad">backends, maps and devices</span></h2>
+        <p class="sec-sub">Four groups that cover most of my day-to-day work.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg></span>
+            <h3>Backend &amp; reactive</h3><span class="skill-num">01</span>
+          </div>
+          <div class="chips">
+            <span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Spring WebFlux</span><span class="chip">Spring Security</span><span class="chip">Apache Kafka</span><span class="chip">JWT</span><span class="chip">OAuth2</span><span class="chip">R2DBC</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+            <h3>Mobile &amp; native</h3><span class="skill-num">02</span>
+          </div>
+          <div class="chips">
+            <span class="chip">Rust</span><span class="chip">Tauri</span><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">Android IME</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span>
+            <h3>Data &amp; messaging</h3><span class="skill-num">03</span>
+          </div>
+          <div class="chips">
+            <span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Flyway</span><span class="chip">MinIO</span><span class="chip">SQLite</span>
+          </div>
+        </article>
+        <article class="skill-card glass card-sheen">
+          <div class="skill-head">
+            <span class="info-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+            <h3>Web &amp; tooling</h3><span class="skill-num">04</span>
+          </div>
+          <div class="chips">
+            <span class="chip">Go</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">TypeScript</span><span class="chip">Angular</span><span class="chip">Next.js</span><span class="chip">Docker</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <a class="project-card" href="https://github.com/rjruet/FMS">
-    <span class="lang lang-python" title="Python"></span>
-    <h3>FMS</h3>
-    <p>Fraud-management lab: a transaction simulator, a FastAPI backend and an Angular UI for exploring fraud scenarios end to end.</p>
-    <span class="project-meta">Python · FastAPI · Angular</span>
-  </a>
+    <!-- FLAGSHIP -->
+    <section id="flagship" class="section" aria-labelledby="flagship-title">
+      <div class="sec-head">
+        <span class="mono-tag">03 · Flagship</span>
+        <h2 id="flagship-title">BirdsEye</h2>
+      </div>
+      <article class="flagship">
+        <div class="flagship-top">
+          <span class="pill pill-cyan">◆ Flagship application</span>
+          <span class="pill pill-muted">Election data &amp; GIS platform</span>
+          <span class="pill pill-muted">Private source · walkthrough on request</span>
+        </div>
+        <p class="flagship-sub">Java 21 · Spring WebFlux · PostgreSQL · R2DBC · Flyway</p>
+        <p class="flagship-desc">BirdsEye is a national-scale election management platform: voter and candidate records, constituency and vote-center mapping, OCR-assisted data imports, and a reactive API behind a secure admin console — backed by a companion geography lookup service.</p>
+        <ul class="feat-grid">
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Voter roll pipeline</strong> — upload, verify and rectify scanned voter data with OCR checks.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Constituencies &amp; GIS</strong> — area hierarchy, vote centers and map views.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Candidates &amp; results</strong> — parties, polling agents and result tracking.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Security</strong> — JWT plus Google OAuth2, role-based access and rate limiting.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Reactive core</strong> — WebFlux, R2DBC PostgreSQL, Flyway migrations and caching.</span></li>
+          <li><span class="feat-mark"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span><strong>Lookup API</strong> — divisions, districts, upazilas, unions, wards, villages and parties.</span></li>
+        </ul>
+        <div class="flagship-stats">
+          <div class="fstat"><strong>405</strong><span>Java source files</span></div>
+          <div class="fstat"><strong>53</strong><span>Controllers</span></div>
+          <div class="fstat"><strong>Java 21</strong><span>Spring Boot 3.2</span></div>
+        </div>
+        <div class="flagship-links">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener">Request a walkthrough ↗</a>
+          <a class="btn btn-glass" href="#repositories">Explore public code</a>
+        </div>
+      </article>
+    </section>
 
-  <a class="project-card" href="https://github.com/rjruet/spring-jwt-auth-webflux">
-    <span class="lang lang-java" title="Java"></span>
-    <h3>spring-jwt-auth-webflux</h3>
-    <p>JWT authentication service built on Spring WebFlux — a compact reference for reactive security plumbing.</p>
-    <span class="project-meta">Java · Spring WebFlux · JWT</span>
-  </a>
+    <!-- REPOSITORIES -->
+    <section id="repositories" class="section" aria-labelledby="repos-title">
+      <div class="sec-head">
+        <span class="mono-tag">04 · Repositories</span>
+        <h2 id="repos-title">Public repositories, <span class="grad">short or in detail</span></h2>
+        <p class="sec-sub">Every public repository on this account, with real numbers from GitHub. Use <strong>Smart</strong> to see featured work in detail and the rest as compact rows, or switch to all-compact or all-detailed. Private work — including BirdsEye — is not listed here.</p>
+      </div>
+
+      <div class="repo-stats" aria-label="Repository statistics">
+        <div class="rstat"><strong>49</strong><span>Repositories owned</span></div>
+        <div class="rstat"><strong>8</strong><span>Public · listed below</span></div>
+        <div class="rstat"><strong>41</strong><span>Private</span></div>
+        <div class="rstat"><strong>2 ★</strong><span>Stars earned</span></div>
+      </div>
+
+      <div class="lang-panel">
+        <span class="mono-tag" style="letter-spacing:.12em">Languages &amp; types</span>
+        <div class="lang-bar" aria-hidden="true">
+          <i style="width:12.5%;background:#dea584"></i>
+          <i style="width:12.5%;background:#f1e05a"></i>
+          <i style="width:12.5%;background:#e34c26"></i>
+          <i style="width:50%;background:#94a3b8"></i>
+          <i style="width:12.5%;background:#64748b"></i>
+        </div>
+        <div class="lang-legend">
+          <span><b style="background:#dea584"></b>Rust</span>
+          <span><b style="background:#f1e05a"></b>JavaScript</span>
+          <span><b style="background:#e34c26"></b>HTML</span>
+          <span><b style="background:#94a3b8"></b>Releases &amp; model packs</span>
+          <span><b style="background:#64748b"></b>Other</span>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="repoSearch" type="search" placeholder="Search repositories, tech or features…" aria-label="Search repositories">
+        </div>
+        <div class="filter-chips" role="group" aria-label="Filter repositories">
+          <button class="fchip active" data-filter="all" type="button">All</button>
+          <button class="fchip" data-filter="featured" type="button">Featured</button>
+          <button class="fchip" data-filter="apps" type="button">Apps</button>
+          <button class="fchip" data-filter="releases" type="button">Releases</button>
+        </div>
+        <div class="seg" role="group" aria-label="Display density">
+          <button class="active" data-mode="smart" type="button" title="Featured detailed, rest compact">Smart</button>
+          <button data-mode="compact" type="button">Compact</button>
+          <button data-mode="detailed" type="button">Detailed</button>
+        </div>
+        <select class="sort-select" id="repoSort" aria-label="Sort repositories">
+          <option value="updated">Recently updated</option>
+          <option value="name">Name (A–Z)</option>
+          <option value="stars">Most stars</option>
+        </select>
+      </div>
+
+      <div class="repo-result-meta">
+        <span id="repoCount">Showing 8 of 8 repositories</span>
+        <span>source: public GitHub data</span>
+      </div>
+
+      <div id="repoOutput" aria-live="polite"></div>
+      <noscript><p class="sec-sub">Enable JavaScript to browse the repository explorer.</p></noscript>
+    </section>
+
+    <!-- LINKS -->
+    <section id="links" class="section" aria-labelledby="links-title">
+      <div class="sec-head">
+        <span class="mono-tag">05 · Links &amp; contact</span>
+        <h2 id="links-title">Find me <span class="grad">around the web</span></h2>
+      </div>
+      <div class="links-grid">
+        <a class="link-card glass card-sheen" href="https://github.com/rjruet" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span>
+          <span class="link-copy"><strong>GitHub</strong><span>@rjruet · code &amp; repositories</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <span class="link-copy"><strong>LinkedIn</strong><span>Md. Rabiul Alam · professional profile</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://www.youtube.com/@MindCoderBd" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></span>
+          <span class="link-copy"><strong>YouTube</strong><span>@MindCoderBd · MindCoder channel</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a class="link-card glass card-sheen" href="https://www.facebook.com/mralam1988" target="_blank" rel="noopener">
+          <span class="link-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+          <span class="link-copy"><strong>Facebook</strong><span>mralam1988 · personal profile</span></span>
+          <svg class="ico link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+
+      <div class="quick-panel glass">
+        <h3>Releases &amp; quick links</h3>
+        <div class="quick-grid">
+          <a class="quick-item" href="https://github.com/rjruet/compilot-release" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span>Lekhok releases — Windows installer &amp; Android APK</span><small>releases ↗</small></a>
+          <a class="quick-item" href="https://github.com/rjruet/lekhok-model-packs" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>Lekhok model packs — public model packs</span><small>repo ↗</small></a>
+          <a class="quick-item" href="https://github.com/rjruet/bji-releases" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span>BJI Daily Report releases — public APK builds</span><small>releases ↗</small></a>
+          <a class="quick-item" href="https://github.com/rjruet/ieb-releases" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span>IEB Election releases — public APK builds</span><small>releases ↗</small></a>
+          <a class="quick-item" href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>Connect on LinkedIn</span><small>linkedin ↗</small></a>
+          <a class="quick-item" href="https://github.com/rjruet?tab=repositories" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><span>Browse all public repositories on GitHub</span><small>github ↗</small></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© <span id="year">2026</span> Md. Rabiul Alam · Built with Jekyll · Hosted on GitHub Pages</span>
+      <span>rjruet.github.io</span>
+    </footer>
+  </main>
 </div>
 
-<p class="more-link">
-  <a href="https://github.com/rjruet?tab=repositories">Browse all repositories on GitHub →</a>
-</p>
+<!-- Command palette -->
+<div class="palette-wrap" id="paletteWrap" hidden>
+  <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="palette-input">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="paletteInput" type="text" placeholder="Jump to a section or find a repository…" autocomplete="off">
+    </div>
+    <div class="palette-list" id="paletteList"></div>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> select</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</div>
 
-<h2 id="links">Links</h2>
-<ul class="links">
-  <li><a href="https://www.linkedin.com/in/md-rabiul-alam-6382a833/">LinkedIn</a> — professional profile</li>
-  <li><a href="https://www.youtube.com/@MindCoderBd">YouTube</a> — MindCoder channel</li>
-  <li><a href="https://www.facebook.com/mralam1988">Facebook</a> — personal profile</li>
-  <li><a href="https://github.com/rjruet/birdseye">BirdsEye</a> — flagship election data &amp; GIS platform</li>
-  <li><a href="https://github.com/rjruet/birdseyelookup">BirdsEye Lookup</a> — geography lookup service</li>
-  <li><a href="https://github.com/rjruet">github.com/rjruet</a> — code and repositories</li>
-  <li><a href="https://github.com/rjruet/compilot-release">Lekhok releases</a> — Windows installer and Android APK</li>
-  <li><a href="https://github.com/rjruet/bji-releases">BJI Daily Report releases</a> — public APK builds</li>
-  <li><a href="https://github.com/rjruet/ieb-releases">IEB Election releases</a> — public APK builds</li>
-</ul>
-
-<hr>
-
-<p class="site-foot">Built with Jekyll · Hosted on GitHub Pages</p>
+<script>window.REPOS = {{ site.data.repositories | jsonify }};</script>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

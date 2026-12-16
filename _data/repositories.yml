@@ -1,0 +1,127 @@
+# Public repositories shown in the Repositories explorer.
+# Source: GitHub API (public, non-fork repositories owned by rjruet), Dec 2026.
+# Everything here is a real public repository. Private work is never listed.
+#
+# Fields
+#   name, title, summary, desc, features, tech, lang, color, stars, updated,
+#   tier (featured | standard), group (app | release), code, releaseUrl
+
+- name: compilot
+  title: Lekhok
+  vis: public
+  tier: featured
+  group: app
+  lang: Rust
+  color: "#dea584"
+  stars: 1
+  updated: "2026-12-16"
+  code: https://github.com/rjruet/compilot
+  releaseUrl: https://github.com/rjruet/compilot-release
+  summary: Offline-first bilingual Bengali + English predictive writing tool
+  desc: "On-device bilingual Bengali + English predictive writing tool. Predicts words and phrases as you type, fixes typos, and learns on your own machine — offline, no account, no telemetry."
+  features:
+    - On-device next-word and phrase prediction
+    - Fixes typos in place and learns your recurring phrasing locally
+    - Tauri v2 Windows desktop app and native Android IME
+    - "Offline by default — no account, no telemetry"
+    - Optional AI rewriting with your own API key
+  tech:
+    - Rust
+    - Tauri
+    - Android IME
+    - UniFFI
+
+- name: compilot-release
+  title: Lekhok releases
+  vis: public
+  tier: standard
+  group: release
+  lang: Releases
+  color: "#94a3b8"
+  stars: 1
+  updated: "2026-12-16"
+  code: https://github.com/rjruet/compilot-release
+  summary: Lekhok public release builds — Windows installer and Android APK.
+
+- name: lekhok-model-packs
+  title: Lekhok model packs
+  vis: public
+  tier: standard
+  group: release
+  lang: Model packs
+  color: "#94a3b8"
+  stars: 0
+  updated: "2026-11-24"
+  code: https://github.com/rjruet/lekhok-model-packs
+  summary: Public model packs for Lekhok.
+
+- name: bji-releases
+  title: BJI Daily Report releases
+  vis: public
+  tier: standard
+  group: release
+  lang: Releases
+  color: "#94a3b8"
+  stars: 0
+  updated: "2026-11-18"
+  code: https://github.com/rjruet/bji-releases
+  summary: BJI Daily Report — public APK releases and update manifest.
+
+- name: ieb-releases
+  title: IEB Election releases
+  vis: public
+  tier: standard
+  group: release
+  lang: Releases
+  color: "#94a3b8"
+  stars: 0
+  updated: "2026-11-05"
+  code: https://github.com/rjruet/ieb-releases
+  summary: IEB Election 2027–2028 APK releases.
+
+- name: online-shopping
+  title: online-shopping
+  vis: public
+  tier: standard
+  group: app
+  lang: JavaScript
+  color: "#f1e05a"
+  stars: 0
+  updated: "2018-12-10"
+  code: https://github.com/rjruet/online-shopping
+  summary: Early full-stack shopping practice app — JavaScript frontend with a Java backend.
+  desc: "Practice shopping application from 2018: a JavaScript storefront (onlineshopping) with a Java backend (shoppingbackend)."
+  tech:
+    - JavaScript
+    - Java
+    - CSS
+
+- name: BeginnerJava
+  title: BeginnerJava
+  vis: public
+  tier: standard
+  group: app
+  lang: Empty
+  color: "#94a3b8"
+  stars: 0
+  updated: "2019-11-08"
+  code: https://github.com/rjruet/BeginnerJava
+  summary: Empty repository kept from early Java learning (2019).
+
+- name: rjruet.github.io
+  title: rjruet.github.io
+  vis: public
+  tier: standard
+  group: app
+  lang: HTML
+  color: "#e34c26"
+  stars: 0
+  updated: "2026-12-17"
+  code: https://github.com/rjruet/rjruet.github.io
+  summary: Source of this personal site — built with Jekyll and hosted on GitHub Pages.
+  desc: "This page: an enterprise-style single-page portfolio rendered by Jekyll on GitHub Pages."
+  tech:
+    - Jekyll
+    - HTML
+    - CSS
+    - JavaScript
