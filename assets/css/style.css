@@ -149,7 +149,8 @@ button,input,select{font:inherit;color:inherit}
   display:flex;
   flex-direction:column;
   gap:22px;
-  overflow:auto;
+  overflow-y:auto;
+  overflow-x:hidden;
   scrollbar-width:thin;
 }
 .side-close{display:none}
@@ -280,8 +281,8 @@ kbd{
   background:var(--surface);
   color:var(--muted);
 }
-.side-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.socials{display:flex;gap:5px}
+.side-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.socials{display:flex;gap:5px;flex-wrap:wrap}
 .icon-btn{
   width:34px;
   height:34px;
